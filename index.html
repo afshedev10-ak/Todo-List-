@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="page-backdrop"></div>
+
+    <button id="themeToggle" class="theme-toggle" title="Toggle dark/light mode">🌙</button>
+
+    <div class="app-shell">
+
+        <header class="app-header">
+            <h1>✦ My Todo List</h1>
+            <p class="app-subtitle">Stay organized, stay calm.</p>
+        </header>
+
+        <div class="panel">
+
+            
+            <div class="progress-card">
+                <div class="progress-info">
+                    <span id="progressText">0% complete</span>
+                    <span id="progressCount">0 / 0 tasks</span>
+                </div>
+                <div class="progress-bar-track">
+                    <div id="progressBar" class="progress-bar-fill"></div>
+                </div>
+            </div>
+
+
+            <div class="add-task-card">
+                <label for="taskInput">What do you need to do?</label>
+                <input type="text" id="taskInput" placeholder="What do you need to do?">
+                <div class="add-task-controls">
+
+                    <label for="categorySelect">Category</label>
+                    <select id="categorySelect">
+                        <option value="Work">Work</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Urgent">Urgent</option>
+                    </select>
+
+                    <label for="prioritySelect">Priority</label>
+                    <select id="prioritySelect">
+                        <option value="Low">Low</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="High">High</option>
+                    </select>
+                    <button id="addBtn">Add Task</button>
+                </div>
+            </div>
+
+            <div class="filter-card">
+                <label for="searchInput">Search Tasks</label>
+                <input type="text" id="searchInput" placeholder="🔍 Search tasks...">
+
+                <div class="filter-controls">
+                    <label for="filterCategory">Filter by Category</label>
+                    <select id="filterCategory">
+                        <option value="all">All Categories</option>
+                        <option value="Work">Work</option>
+                        <option value="Personal">Personal</option>
+                        <option value="Urgent">Urgent</option>
+                    </select>
+
+
+                    <label for="filterPriority">Filter by Priority</label>
+                    <select id="filterPriority">
+                        <option value="all">All Priorities</option>
+                        <option value="Low">Low</option>
+                        <option value="Medium">Medium</option>
+                        <option value="High">High</option>
+                    </select>
+
+                    <label for="filterStatus">Filter by Status</label>
+                    <select id="filterStatus">
+                        <option value="all">All Status</option>
+                        <option value="active">Active</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                </div>
+            </div>
+
+            <ul id="tasklist"></ul>
+
+ 
+
+    <script src="script.js"></script>
+</body>
+</html>
