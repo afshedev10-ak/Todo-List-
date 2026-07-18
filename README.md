@@ -3,7 +3,7 @@
 A clean, responsive Todo List web app built with vanilla **HTML, CSS, and JavaScript** — no frameworks, no build tools. Just open `index.html` in a browser and go.
 
 ## 🔗 Live Demo
-[View Project on Netlify](https://todo-list.netlify.app)
+[View Project on Netlify](https://todo-list-afshedev10.netlify.app/)
 
 
 ## ✨ Features
