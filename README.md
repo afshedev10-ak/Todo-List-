@@ -46,8 +46,8 @@ That's it — the app runs entirely client-side.
 
 ## 🛠️ Built With
 
-- **HTML** — semantic structure
-- **CSS** — custom properties (CSS variables) for theming, Flexbox for layout, media queries for responsiveness
+- **HTML5** — semantic structure
+- **CSS3** — custom properties (CSS variables) for theming, Flexbox for layout, media queries for responsiveness
 - **JavaScript** — DOM manipulation, event handling, and the Web Storage API
 
 ## 📋 Usage
